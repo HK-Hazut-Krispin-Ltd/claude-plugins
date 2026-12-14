@@ -1,10 +1,10 @@
 {
   "name": "jampa",
   "displayName": "Jampa",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
   "author": {
-    "name": "Jampa",
+    "name": "HK Hazut Krispin Ltd",
     "email": "info@jampa.ai"
   },
   "homepage": "https://admin.jampa.ai/ai-connections/help",
